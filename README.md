@@ -1,34 +1,33 @@
 # Laplace's Equation Solver
 
-This project solves Laplace’s equation on a 2D grid using the **finite difference method**.
+Finite-difference solver for 2D potential fields.
 
 ---
 
 ## 📂 Code Structure
-- **main.py** → grid initialization, boundary setup, iterative solver, and plotting.
+- **main.py** → grid setup + iteration loop
 
 ---
 
 ## 🔑 Important Variables
-
-- `grid_size` → resolution of grid (e.g., 50×50).  
-- `boundary_conditions` → dictionary/array defining edge potentials.  
-- `max_iter` → maximum iterations.  
-- `tolerance` → convergence threshold.  
+- `grid_size`: resolution
+- `boundary_conditions`: edge potentials
+- `max_iter`, `tolerance`
 
 ---
 
 ## ⚙️ How to Interact
-
-1. Open `main.py`.  
-2. Modify:
-   - `grid_size` to refine resolution.  
-   - `boundary_conditions` to set new potential values at edges.  
-   - `max_iter` and `tolerance` for convergence speed vs accuracy.  
+Edit boundary conditions to change the equilibrium potential distribution.
 
 ---
 
 ## 🧠 Physical Intuition
-- Different boundary conditions → different equilibrium potential maps.  
-- Larger grid → smoother solutions.  
-- Stricter tolerance → more accurate but slower convergence.  
+- Changing edges reshapes field lines
+- More iterations → better convergence
+
+---
+
+## 🧮 Numerical Models
+- **Jacobi iteration method**
+- Optionally **Gauss–Seidel** update rule for faster convergence
+- Based on **finite difference discretization** of Laplace’s equation
